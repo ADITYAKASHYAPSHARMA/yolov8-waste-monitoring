@@ -1,0 +1,6 @@
+train: /Users/adityasharma/minor project/Waste-monitoring-YOLOv8/dataset/train/images
+val: /Users/adityasharma/minor project/Waste-monitoring-YOLOv8/dataset/valid/images
+test: /Users/adityasharma/minor project/Waste-monitoring-YOLOv8/dataset/test/images
+
+nc: 5
+names: ['Glass', 'Metal', 'Paper', 'Plastic', 'Waste']

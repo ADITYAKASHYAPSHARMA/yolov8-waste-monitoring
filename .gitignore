@@ -1,0 +1,8 @@
+myenv/
+dataset/
+dataset_repo/
+dataset_repo_2/
+runs/
+*.pt
+*.zip
+*.jpg
